@@ -1,23 +1,27 @@
-/* Ledger Balance System
+//Ledger Balance System
+import {User} from './user.js';
 
-const User = require('./user.js')
+
+
+
 
 const person = new User("Bin Rashid", "Muhamad Abu Bakar");
-
+console.log(person.fullname());
 const greeting = document.getElementById("greeting");
-greeting.textContent = `Welcome, ${person.fullname?.lastName}!`;
+greeting.textContent = `Welcome, ${person.fullname()}!`;
 
 const expenses = ["food", "rent", "others", "saving"];
 
 function calculate() {
-  const salary = Number(document.getElementById("salary").value) || 0;
-
   let total = 0;
+  const salary = Number(document.getElementById("salary").value) || 0;
+  
+  
+
   for (let i = 0; i < expenses.length; i++) {
     const val = Number(document.getElementById(expenses[i]).value) || 0;
     total += val;
   }
-
   const balance = salary - total;
   const percent = (balance / salary) * 100;
 
@@ -25,7 +29,11 @@ function calculate() {
   result.textContent = `Net Balance: $${balance} (${
     percent.toFixed(1) + '%'
   } of income)`;
+  result.removeAttribute("hidden");
 
   result.style.backgroundColor = balance >= 0 ? "#d4edda" : "#f8d7da";
   result.style.color = balance >= 0 ? "#155724" : "#721c24";
 }
+
+const calculateBtn = document.getElementById("calculateBtn");
+calculateBtn.addEventListener("click", calculate)
