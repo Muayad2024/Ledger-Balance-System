@@ -2,11 +2,8 @@
 import {User} from './user.js';
 
 
+const person = new User("Muayad", "Elamin");
 
-
-
-const person = new User("Bin Rashid", "Muhamad Abu Bakar");
-console.log(person.fullname());
 const greeting = document.getElementById("greeting");
 greeting.textContent = `Welcome, ${person.fullname()}!`;
 
@@ -24,7 +21,7 @@ function calculate() {
   }
   const balance = salary - total;
   const percent = (balance / salary) * 100;
-
+ 
   const result = document.getElementById("result");
   result.textContent = `Net Balance: $${balance} (${
     percent.toFixed(1) + '%'
