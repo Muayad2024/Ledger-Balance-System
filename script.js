@@ -42,7 +42,6 @@ async function calculate() {
   }
   else {
     result.textContent = `Net Balance: ${(balance/rate).toFixed(1)} ${currency.value} (${percent.toFixed(1) + '%'} of income)`;
-
     result.removeAttribute("hidden");
   }
   
