@@ -7,10 +7,10 @@ const SecondName = prompt("What is your Second Name?");
 
 const nullDetect = (strVal) => {
   if (strVal === null) {
-    return ""
+    return "";
   }
   else {
-    return strVal
+    return strVal;
   }
 }
 const person = new User(`${nullDetect(firstName)}`, `${nullDetect(SecondName)}`);

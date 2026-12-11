@@ -4,10 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ledger Balance System</title>
+  
+  <!-- Light Bootstrap Integration -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Your Custom CSS (Handles most styling) -->
   <link rel="stylesheet" href="style.css">
+  
   <link rel="icon" type="image/x-icon" href="finance-currency-pound.png">
 </head>
 <body>
+
   <div class="container">
     <img src="money-1372408355b9H.jpg" alt="Ledger Header">
     <h1>Ledger Balance System</h1>
@@ -20,16 +27,20 @@
       <label>Others:       <input type="number" id="others" placeholder="0"></label>
       <label>Saving Goal:  <input type="number" id="saving" placeholder="0"></label>
     </div>
+    
     <label for="currency">Show Balance Currency in:</label>
-    <select class="form" name="CurrencyOption" id="currency">
+    <select class="form form-select" name="CurrencyOption" id="currency">
       <option value="MYR" selected>MYR</option>
       <option value="USD">USD</option>
       <option value="AUD">AUD</option>
       <option value="NZD">NZD</option>
     </select>
-    <button id="calculateBtn">Calculate Balance</button>
+    
+    <button id="calculateBtn" class="btn btn-dark">Calculate Balance</button>
+    
     <div id="result" class="result" hidden></div>
   </div>
+  
   <script type="module" src="script.js"></script>
 </body>
 </html>
