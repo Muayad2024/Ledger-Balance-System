@@ -1,4 +1,4 @@
-const exchangeCurrency = async (inputCurr, outputCurr) => {
+export const exchangeCurrency = async (inputCurr, outputCurr) => {
     try {
         const res = await fetch(`https://api.frankfurter.dev/v1/latest?base=${inputCurr}&symbols=${outputCurr}`);
        
@@ -15,4 +15,4 @@ const exchangeCurrency = async (inputCurr, outputCurr) => {
     }
 };
 
-exchangeCurrency("USD", "MYR");
+// exchangeCurrency("USD", "MYR");

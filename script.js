@@ -1,5 +1,7 @@
 //Ledger Balance System
 import {User} from './user.js';
+import {exchangeCurrency} from './CurrencyExchange.js';
+exchangeCurrency("USD", "MYR");
 
 
 const person = new User("Muayad", "Elamin");
