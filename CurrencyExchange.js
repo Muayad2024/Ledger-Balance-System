@@ -14,4 +14,3 @@ export const exchangeCurrency = async (inputCurr, outputCurr) => {
     }
 };
 
-// exchangeCurrency("USD", "MYR");

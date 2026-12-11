@@ -44,4 +44,4 @@ async function calculate() {
 }
 
 const calculateBtn = document.getElementById("calculateBtn");
-calculateBtn.addEventListener("click", calculate)
+calculateBtn.addEventListener("click", calculate);
