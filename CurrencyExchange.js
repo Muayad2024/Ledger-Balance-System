@@ -8,7 +8,6 @@ export const exchangeCurrency = async (inputCurr, outputCurr) => {
         
         const rateObj = await res.json();
         const rate = rateObj.rates[outputCurr];
-        console.log(rate);
         return rate;
     } catch (err) {
         console.error("error happened:", err);
