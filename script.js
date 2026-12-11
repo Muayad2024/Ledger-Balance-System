@@ -1,13 +1,22 @@
 //Ledger Balance System
 import {User} from './user.js';
 import {exchangeCurrency} from './CurrencyExchange.js';
-console.log(await exchangeCurrency("USD", "MYR"));
 
+const firstName = prompt("What is your First Name?");
+const SecondName = prompt("What is your Second Name?");
 
-const person = new User("Muayad", "Elamin");
+const nullDetect = (strVal) => {
+  if (strVal === null) {
+    return ""
+  }
+  else {
+    return strVal
+  }
+}
+const person = new User(`${nullDetect(firstName)}`, `${nullDetect(SecondName)}`);
 
 const greeting = document.getElementById("greeting");
-greeting.textContent = `Welcome, ${person.fullname()}!`;
+greeting.textContent = `Welcome ${person.fullname()}`;
 
 const expenses = ["food", "rent", "others", "saving"];
 
@@ -40,6 +49,7 @@ async function calculate() {
   
 
   result.style.backgroundColor = balance >= 0 ? "#d4edda" : "#f8d7da";
+  document.body.style.backgroundColor = balance >= 0 ? "#09b932" : "#e60f21";
   result.style.color = balance >= 0 ? "#155724" : "#721c24";
 }
 
